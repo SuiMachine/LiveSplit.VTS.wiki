@@ -1,4 +1,4 @@
-Here are available function names and their descriptions that get called from Lua.
+Here are available function names and their descriptions that get called from Lua. Note that if the function is not defined, LiveSplit won't call it - you can use that to write more minimalistic code.
 
 # OnStart
 This is performed when you start a "run", ergo the timer starts.
